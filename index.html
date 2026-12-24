@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ReelNest</title>
+<title>VeDiO_GaRdEn</title>
 <meta name="claude:search" content="A gallery for saved videos. Paste links or import an Instagram data file, and videos are sorted into categories automatically. Search, filter, mark as watched and remove them in a grid of colorful tiles.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Oswald:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@400;700&family=Bebas+Neue&family=Comfortaa:wght@400;700&family=Dancing+Script:wght@500;700&family=Lobster&family=Merriweather:wght@400;700&family=Montserrat:wght@400;700&family=Pacifico&family=Plus+Jakarta+Sans:wght@400;500;700;800&family=Raleway:wght@400;700&display=swap">
 <style>
@@ -47,9 +47,9 @@ button,.btn,select,input,textarea{border-radius:14px}button,.btn{border-radius:9
 .cover{aspect-ratio:3/4;font-size:17px}.v details div{padding:8px 0 0}.v summary{font-weight:700;font-size:13px}
 #sortertab pre{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;margin:6px 0;user-select:all}#sortertab li{margin-bottom:8px}
 </style></head><body><main>
-<header><h1>ReelNest</h1><p id="stats"></p><a href="#videos">Browse videos</a></header>
-<nav aria-label="Main"><strong>ReelNest</strong><a href="#home">Home</a><a href="#videos">Videos</a><a href="#sorter">Sorter</a><a href="#python">Python</a><a href="#options">⚙ Settings</a><a href="#link">Link</a></nav>
-<section id="linktab" hidden><p>Copy this address to share ReelNest.</p><input id="url" readonly aria-label="ReelNest link" style="width:100%"><div class="row"><button class="main" id="copy">Copy link</button></div><p id="copied" role="status"></p></section>
+<header><h1>VeDiO_GaRdEn</h1><p id="stats"></p><a href="#videos">Browse videos</a></header>
+<nav aria-label="Main"><strong>VeDiO_GaRdEn</strong><a href="#home">Home</a><a href="#videos">Videos</a><a href="#sorter">Sorter</a><a href="#python">Python</a><a href="#options">⚙ Settings</a><a href="#link">Link</a></nav>
+<section id="linktab" hidden><p>Copy this address to share VeDiO_GaRdEn.</p><input id="url" readonly aria-label="VeDiO_GaRdEn link" style="width:100%"><div class="row"><button class="main" id="copy">Copy link</button></div><p id="copied" role="status"></p></section>
 <section id="sortertab" hidden><h2>Video and audio sorter (Windows)</h2>
 <p>Copies your videos and music into sorted folders on another drive. Your original files stay as they are.</p>
 <div class="row"><button class="main" id="getsorter">Download sorter</button></div><p id="sortmsg" role="status"></p>
@@ -231,7 +231,7 @@ face.style.cssText='cursor:pointer;margin-right:6px';dot.style.cssText='display:
 function setFace(src){const on=String(src).startsWith('data:image/jpeg;base64,');dot.style.backgroundImage=on?`url("${src}")`:'';dot.textContent=on?'':'+'}
 face.append(dot,facePic);document.querySelector('nav').prepend(face);setFace('');try{setFace(localStorage.getItem('face'))}catch(e){}
 const who=el('input',{placeholder:'Your name',ariaLabel:'Your name',maxLength:30});who.style.cssText='width:150px;min-width:0;font-weight:700';
-function showName(){document.querySelector('header h1').textContent=who.value.trim()?who.value.trim()+'’s ReelNest':'ReelNest'}
+function showName(){document.querySelector('header h1').textContent=who.value.trim()?who.value.trim()+'’s VeDiO_GaRdEn':'VeDiO_GaRdEn'}
 who.onchange=()=>{showName();try{localStorage.setItem('who',who.value.trim())}catch(e){$('msg').textContent='This browser could not save your name.'}};
 try{who.value=localStorage.getItem('who')||''}catch(e){}showName();
 document.querySelector('nav strong').replaceChildren(who);
@@ -294,7 +294,7 @@ const hello=el('dialog',{}),ok=el('button',{className:'main',textContent:'Get st
 hello.style.cssText='max-width:320px;width:85%;text-align:center;border:0;border-radius:22px;padding:28px 20px;background:var(--card);color:var(--ink)';
 let been=false,seen=false;try{been=!!localStorage.getItem('visited');seen=!!sessionStorage.getItem('greeted');localStorage.setItem('visited','1');sessionStorage.setItem('greeted','1')}catch(e){}
 const first=who.value.trim();
-hello.append(el('h2',{textContent:(been?'Welcome back':'Welcome to ReelNest')+(first?`, ${first}`:'')}),el('p',{textContent:been?'Your saved videos are waiting for you.':'Start by adding your first video in Settings.'}),ok);
+hello.append(el('h2',{textContent:(been?'Welcome back':'Welcome to VeDiO_GaRdEn')+(first?`, ${first}`:'')}),el('p',{textContent:been?'Your saved videos are waiting for you.':'Start by adding your first video in Settings.'}),ok);
 document.body.append(hello);if(!seen)hello.showModal?.();
 $('q').oninput=render;render();
 </script></body></html>
